@@ -157,3 +157,7 @@ As imagens em `images/` documentam os principais pontos do fluxo: arquitetura, S
 Atividade prática de treinamento em AWS realizada como parte do meu aprendizado. Este repositório é um registro pessoal de estudo, escrito com minhas próprias palavras, sem reproduzir conteúdo protegido do material original.
 
 O **FileGator** é um projeto open source de terceiros usado como ferramenta de demonstração no laboratório; direitos e licença pertencem aos seus autores. Projeto oficial: https://filegator.io/
+
+---
+
+**Data da atividade:** 09 de outubro de 2026.
